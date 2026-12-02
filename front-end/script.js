@@ -6,7 +6,7 @@ const studentDetails = document.getElementById("studentDetails");
 
 async function loadStudents() {
 
-    const response = await fetch("http://localhost:8080/students");
+    const response = await fetch("/api/students");
 
     const students = await response.json();
 
@@ -39,7 +39,7 @@ studentForm.addEventListener("submit", async function(event) {
 
     try {
 
-        const response = await fetch("http://localhost:8080/students", {
+        const response = await fetch("/api/students", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
